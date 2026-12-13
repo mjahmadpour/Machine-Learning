@@ -1,3 +1,6 @@
+<p align = "center">
+  <img src="Tehran-House-Price.jpg" width="100%">
+</p>
 <h1>Tehran House Price Prediction</h1>
 
 <h2>Project Overview</h2>
